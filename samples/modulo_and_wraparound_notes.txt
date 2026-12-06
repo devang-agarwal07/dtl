@@ -1,0 +1,15 @@
+# Modular Arithmetic — Modulo operator
+The modulo operator gives the remainder after integer division.
+In Python and C the modulo operator is written with the percent sign.
+Example: 7 mod 5 = 2 because 7 = 1 × 5 + 2.
+Likewise 10 mod 5 = 0 because 5 divides 10 exactly.
+Another case: 13 mod 4 = 1.
+For any positive n, the result of x mod n is always between 0 and n minus 1.
+
+# Circular Queues — Wraparound
+A circular queue reuses freed cells by letting the rear index wrap around to the start of the array.
+The next rear index is computed as rear = (rear + 1) mod capacity, using the modulo operator.
+With capacity 5, if rear is at index 4, the next enqueue places the item at index 0.
+With capacity 8 and rear at index 7, the next rear index is 0.
+With capacity 6 and front at index 5, one dequeue moves front to index 0.
+Front wraps the same way: front = (front + 1) mod capacity.

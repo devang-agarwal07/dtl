@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaskLens</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%232f5fd0%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>TaskLens</h1>
+  <span id="model-status" class="pill">checking AI…</span>
+  <div class="student-bar" id="student-bar" hidden>
+    <span id="student-name"></span>
+    <button id="sign-out" class="secondary">Sign out</button>
+  </div>
+</header>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<main id="auth-panel" hidden>
+  <section class="panel auth-card">
+    <h2 id="auth-heading">Student sign-in</h2>
+    <form id="auth-form">
+      <fieldset id="register-fields" hidden disabled>
+        <label>Full name <input name="name" maxlength="60" autocomplete="name" required></label>
+        <label>Year of study <input name="academic_year" type="number" min="1" max="8" required></label>
+        <label id="import-profile" hidden><input type="checkbox" name="import_profile"> Keep the uploads and progress from this browser’s previous active profile</label>
+      </fieldset>
+      <label>User ID <input name="user_id" minlength="3" maxlength="40" autocomplete="username" required></label>
+      <label>Email address <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
+      <label>Password <input id="auth-password" name="password" type="password" maxlength="128" autocomplete="current-password" required></label>
+      <p id="auth-error" role="alert" hidden></p>
+      <button type="submit" id="auth-submit">Sign in</button>
+      <button type="button" id="auth-toggle" class="secondary">Create a student account</button>
+    </form>
+  </section>
+</main>
+
+<main id="app" hidden>
+  <section id="upload-section" class="panel">
+    <h2>1 · Upload materials</h2>
+    <p class="hint">Text-based PDF, PPTX, or TXT · max 10 MB each</p>
+    <form id="upload-form">
+      <input type="file" id="file-input" accept=".pdf,.pptx,.txt" multiple>
+      <button type="submit">Upload</button>
+    </form>
+    <ul id="materials"></ul>
+    <button id="extract-btn" disabled>Extract topics</button>
+  </section>
+
+  <section id="topics-section" class="panel" hidden>
+    <h2>2 · Confirm topics</h2>
+    <p class="hint">Rename, untick anything not on your exam, then set your time.</p>
+    <div id="topic-editor"></div>
+    <div class="row">
+      <label>Exam date <input type="date" id="exam-date"></label>
+      <label>Study minutes per day <input type="number" id="daily-minutes" min="5" max="720" value="60"></label>
+    </div>
+    <button id="confirm-btn">Confirm topics &amp; plan</button>
+  </section>
+
+  <div class="two-col">
+    <section id="quiz-section" class="panel" hidden>
+      <h2>3 · Diagnostic quiz</h2>
+      <button id="start-quiz-btn">Start quiz</button>
+      <div id="quiz"></div>
+    </section>
+
+    <section id="roadmap-section" class="panel" hidden>
+      <h2>4 · Your roadmap</h2>
+      <div id="budget"></div>
+      <div class="row">
+        <label>Minutes per day <input type="number" id="budget-minutes" min="5" max="720"></label>
+        <label>Exam <input type="date" id="budget-exam"></label>
+        <button id="budget-btn" class="secondary">Replan</button>
+        <button id="difficulty-btn" class="secondary">Analyze difficulty</button>
+      </div>
+      <p id="difficulty-status" class="hint" role="status"></p>
+      <div id="roadmap"></div>
+      <div id="deferred"></div>
+    </section>
+  </div>
+</main>
+
+<dialog id="guide-dialog">
+  <article id="guide"></article>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script src="/static/app.js?v=4"></script>
+</body>
+</html>

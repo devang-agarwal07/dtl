@@ -1,0 +1,85 @@
+{
+  "note": "Curated free resources. Each link was opened and returned HTTP 200 on 2026-11-21. Add entries by hand; TaskLens never generates or searches for links.",
+  "difficulty_evidence": [
+    {
+      "aliases": ["address translation", "paging example"],
+      "title": "OSTEP · Linear page-table homework",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+      "summary": "The homework asks learners to compute page-table sizes for different configurations and translate virtual addresses using a linear page table. The calculations use the supplied page size, addresses, and table entries."
+    },
+    {
+      "aliases": ["effective access time"],
+      "title": "Johns Hopkins University · Effective access time exercise",
+      "url": "https://www.cs.jhu.edu/~yairamir/cs418/os5/tsld028.htm",
+      "summary": "The worked example computes effective access time for different TLB hit ratios. Learners combine lookup and memory latency for the hit and miss paths, then weight the two costs by their probabilities."
+    },
+    {
+      "aliases": ["translation look aside buffer", "paging hardware with tlb"],
+      "title": "OSTEP · Measuring TLB performance",
+      "url": "https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021/Book/vm-tlbs.pdf",
+      "summary": "The homework varies the number of pages accessed, times repeated memory accesses, and interprets changes in latency to infer TLB capacity and hit and miss behavior."
+    },
+    {
+      "aliases": ["structure of the page table", "multilevel paging", "multi level page table"],
+      "title": "OSTEP · Multi-level page-table homework",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf",
+      "summary": "The homework asks learners to carry out multi-level address translations, count their memory references, and reason about the effect of caching page-table accesses."
+    }
+  ],
+  "entries": [
+    {
+      "topic": "Queues",
+      "subtopic": null,
+      "aliases": ["queue", "fifo", "enqueue", "dequeue"],
+      "resources": [
+        {"provider": "W3Schools", "title": "DSA Queues", "url": "https://www.w3schools.com/dsa/dsa_data_queues.php"},
+        {"provider": "Wikipedia", "title": "Queue (abstract data type)", "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)"}
+      ]
+    },
+    {
+      "topic": "Queues",
+      "subtopic": "Array implementation",
+      "aliases": ["array implementation", "array queue", "front and rear"],
+      "resources": [
+        {"provider": "USF Data Structure Visualizations", "title": "Queue (Array implementation) – interactive", "url": "https://www.cs.usfca.edu/~galles/visualization/QueueArray.html"},
+        {"provider": "W3Schools", "title": "DSA Queues (array implementation section)", "url": "https://www.w3schools.com/dsa/dsa_data_queues.php"}
+      ]
+    },
+    {
+      "topic": "Circular Queues",
+      "subtopic": "Wraparound",
+      "aliases": ["wraparound", "wrap around", "circular queue", "circular buffer", "ring buffer"],
+      "resources": [
+        {"provider": "GeeksforGeeks", "title": "Implementation of Circular Queue Using Array", "url": "https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/"},
+        {"provider": "Wikipedia", "title": "Circular buffer", "url": "https://en.wikipedia.org/wiki/Circular_buffer"},
+        {"provider": "USF Data Structure Visualizations", "title": "Queue (Array implementation) – watch the indices wrap", "url": "https://www.cs.usfca.edu/~galles/visualization/QueueArray.html"}
+      ]
+    },
+    {
+      "topic": "Circular Queues",
+      "subtopic": null,
+      "aliases": ["circular queue", "circular queues", "full and empty"],
+      "resources": [
+        {"provider": "GeeksforGeeks", "title": "Implementation of Circular Queue Using Array", "url": "https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/"}
+      ]
+    },
+    {
+      "topic": "Modular Arithmetic",
+      "subtopic": "Modulo operator",
+      "aliases": ["modulo", "modulus", "mod operator", "remainder", "modular arithmetic"],
+      "resources": [
+        {"provider": "Khan Academy", "title": "What is modular arithmetic?", "url": "https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/what-is-modular-arithmetic"},
+        {"provider": "W3Schools", "title": "Python Arithmetic Operators (the % operator)", "url": "https://www.w3schools.com/python/python_operators_arithmetic.asp"},
+        {"provider": "Wikipedia", "title": "Modular arithmetic", "url": "https://en.wikipedia.org/wiki/Modular_arithmetic"}
+      ]
+    },
+    {
+      "topic": "Modular Arithmetic",
+      "subtopic": null,
+      "aliases": ["modular arithmetic", "modulo"],
+      "resources": [
+        {"provider": "Khan Academy", "title": "What is modular arithmetic?", "url": "https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/what-is-modular-arithmetic"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[project]
+name = "tasklens"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP"]
+ignore = ["B008"]  # FastAPI's File()/Header() defaults
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:_pytest.python.CallSpec2:DeprecationWarning", "ignore::pytest.PytestRemovedIn10Warning"]
